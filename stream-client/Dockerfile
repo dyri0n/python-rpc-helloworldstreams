@@ -4,6 +4,6 @@ WORKDIR /app
 
 COPY . .
 
-RUN pip install grpcio
+RUN pip install grpcio protobuf
 
 CMD ["python", "client.py"]
